@@ -1,1 +1,1 @@
-const f=require('fs');let i='/input/'+f.readdirSync('/input')[0],s=f.readFileSync(i,'utf8').split('\n');f.writeFileSync('/output/'+i.slice(7,-2)+'out',s.slice(1).map(x=>x.replace(/(.)\1*/g,m=>m.length+m[0])).join('\n'))
+const f=require('fs');let i='/input/'+f.readdirSync('/input')[0],s=f.readFileSync(i,'utf8').split('\n');f.writeFileSync('/output/'+i.slice(7,-2)+'out',s.slice(1).map(x=>x.replace(/([A-Z])\1*/g,m=>m.length+m[0])).join('\n'))
